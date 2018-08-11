@@ -10,9 +10,9 @@
 
 | List | Stack |
 | --- | --- |
-| RDBMS | MySQL / postgres |
-| NoSQL | Mongodb / Cassandra |
-| DB client | SQL pad / pgAdmin / MySQL workbench |
+| RDBMS | Postgres |
+| NoSQL | TBD |
+| DB client | pgAdmin 4|
 | Cache | redis |
 
 
